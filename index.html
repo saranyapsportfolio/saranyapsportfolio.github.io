@@ -138,6 +138,13 @@ footer{margin-top:5rem;padding:2rem 0 0;border-top:1px solid var(--line);font-si
 @media(max-width:850px){.shell{display:block}.masthead{position:sticky;top:0;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:.8rem 1rem;flex-direction:row;align-items:center;gap:1rem}.brand-mark{display:none}.masthead-name{font-size:1rem}.masthead-role{font-size:.7rem}.toc{margin:0;flex-direction:row;flex-wrap:nowrap;gap:.15rem;overflow-x:auto;max-width:60vw;padding:.1rem 0}.toc a{font-size:.68rem;white-space:nowrap;padding:.45rem .55rem}.masthead-contact{display:none}main{padding:2rem 1.2rem 4rem}.hero-row{grid-template-columns:1fr;gap:2rem;padding-top:1rem}.portrait-wrap{justify-self:start;width:270px}.portrait{width:270px;height:340px}.portrait-label{left:12px}.hero h1{font-size:clamp(3rem,11vw,5rem)}.intro-grid{grid-template-columns:1fr}.cap-grid{grid-template-columns:1fr 1fr}.book-grid{grid-template-columns:repeat(3,1fr)}.gallery{grid-template-columns:repeat(3,1fr)}.gallery.wide{grid-template-columns:repeat(2,1fr)}.single-feature{grid-template-columns:1fr}.single-feature img{aspect-ratio:16/9}.credentials{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){section{margin-top:4.5rem}.section-head{align-items:start;flex-direction:column;gap:.2rem}.section-head h2{font-size:1.8rem}.hero-sub{font-size:.92rem}.portrait-wrap,.portrait{width:100%;max-width:300px}.portrait{height:auto;aspect-ratio:4/5}.portrait-wrap::before{inset:12px -8px -12px 8px}.entry{grid-template-columns:1fr;gap:.2rem}.book-grid{grid-template-columns:repeat(2,1fr)}.book-cover img{height:250px}.cap-grid,.credentials{grid-template-columns:1fr}.stat-row{grid-template-columns:1fr 1fr;gap:.8rem}.stat-badge:nth-child(3),.stat-badge:nth-child(4){border-top:1px solid rgba(255,255,255,.28);padding-top:.9rem}.stat-badge:nth-child(3){border-left:0;padding-left:0}.gallery,.gallery.wide{grid-template-columns:repeat(2,1fr)}.campaign{padding:1.15rem}.campaign-title{font-size:1.45rem}.mini-grid{grid-template-columns:1fr}.contact-card{align-items:flex-start;flex-direction:column}.lightbox{padding:1rem}}
 }
+.detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:1.25rem;border-radius:12px;overflow:hidden}
+.detail-card{background:var(--paper2);padding:1.05rem 1.15rem}
+.detail-card span{display:block;color:var(--red);font-family:'Fraunces',serif;font-size:.78rem;margin-bottom:.25rem}
+.detail-card p{margin:0;color:var(--ink);font-size:.82rem;line-height:1.5}
+.campaign-meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.85rem}
+.campaign-pill{font-size:.66rem;color:var(--muted);border:1px solid var(--line);background:rgba(255,255,255,.7);padding:.28rem .6rem;border-radius:999px;letter-spacing:.03em}
+@media(max-width:600px){.detail-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -246,6 +253,31 @@ footer{margin-top:5rem;padding:2rem 0 0;border-top:1px solid var(--line);font-si
       <p class="campaign-desc">Scripted reels for multiple <b>national sales projects</b>, translating campaign briefs into concise, audience-friendly stories for social platforms. The role involved finding the central idea, writing the spoken narrative and shaping the copy so the commercial message could land naturally within a short-form format — while keeping the content conversational, visually clear and aligned with the campaign objective.</p>
       <div class="mini-grid"><div class="mini-card"><span>01</span><b>Brief → Idea</b><p>Finding the strongest story angle inside a campaign brief.</p></div><div class="mini-card"><span>02</span><b>Idea → Script</b><p>Turning the concept into sharp, speakable reel copy.</p></div><div class="mini-card"><span>03</span><b>Script → Screen</b><p>Writing with pacing, visuals and platform behaviour in mind.</p></div></div></div>
     </div>
+
+    <div class="work-item script work-card" data-category="script campaign">
+      <div class="campaign"><div class="campaign-kicker">Branded scripting · Aug–Sep 2024 · 5 Kerala markets</div><div class="campaign-title">HP AI Laptops: RJ-led promotional video scripts</div>
+      <p class="campaign-desc">Developed <b>RJ-led promotional video scripts for HP AI Laptops</b> across five Kerala markets during the Onam season, blending festive storytelling with clear product benefits and adapting swiftly to production constraints.</p>
+      <div class="campaign-meta"><span class="campaign-pill">Aug–Sep 2024</span><span class="campaign-pill">5 Kerala Markets</span><span class="campaign-pill">Onam Campaign</span><span class="campaign-pill">Studio Adaptation</span></div>
+      <div class="detail-grid">
+        <div class="detail-card"><span>01 · Festive Integration</span><p>Incorporated Onam celebrations naturally into the brand's product messaging.</p></div>
+        <div class="detail-card"><span>02 · Benefit-Led Storytelling</span><p>Connected AI features, battery life and video-calling capabilities with relatable festive situations.</p></div>
+        <div class="detail-card"><span>03 · Multi-Market Reach</span><p>Crafted RJ-led video scripts tailored for audiences across five Kerala markets.</p></div>
+        <div class="detail-card"><span>04 · Agile Format Pivot</span><p>Adapted the creative concept for a studio-based format when physical products were unavailable.</p></div>
+      </div></div>
+    </div>
+
+    <div class="work-item script work-card" data-category="script campaign">
+      <div class="campaign"><div class="campaign-kicker">Branded video concept &amp; script · Aug 2024 · Kochi</div><div class="campaign-title">Tata Motors EV: Showroom launch promotional script</div>
+      <p class="campaign-desc">Developed the <b>branded video concept and script for Tata Motors' EV showroom launch in Kochi</b>, combining Onam festivities with a structured walkthrough that highlighted vehicle features, promotional messaging and a clear customer call to action.</p>
+      <div class="campaign-meta"><span class="campaign-pill">Aug 2024</span><span class="campaign-pill">Kochi Launch</span><span class="campaign-pill">Onam Storytelling</span><span class="campaign-pill">RJ Walkthrough</span></div>
+      <div class="detail-grid">
+        <div class="detail-card"><span>01 · Launch Storytelling</span><p>Developed a branded video script tailored for Tata Motors' EV showroom launch in Kochi.</p></div>
+        <div class="detail-card"><span>02 · Cultural Relevance</span><p>Integrated Onam festivities seamlessly into the launch narrative.</p></div>
+        <div class="detail-card"><span>03 · Structured Walkthrough</span><p>Built the flow around an RJ-led showroom tour, vehicle features and promotional messaging.</p></div>
+        <div class="detail-card"><span>04 · Conversion Focus</span><p>Closed with a clear customer call to action to drive showroom visits and inquiries.</p></div>
+      </div></div>
+    </div>
+
 
     <div class="work-item voice work-card" data-category="voice script">
       <div class="campaign"><div class="campaign-kicker">Voice-over scripting · High-reach digital content</div><div class="campaign-title">Voice-overs that travelled to millions</div>
